@@ -1,0 +1,50 @@
+{
+  "Australian": {
+    "real_MJ": 7.040808446388358,
+    "sim_MJ": 13.066884947122272,
+    "real_pct_volta_freando": 9.177820267686425,
+    "sim_pct_volta_freando": 11.089866156787762
+  },
+  "Bahrain": {
+    "real_MJ": 11.824765183402302,
+    "sim_MJ": 16.781095958144252,
+    "real_pct_volta_freando": 13.515981735159817,
+    "sim_pct_volta_freando": 15.342465753424658
+  },
+  "Japanese": {
+    "real_MJ": 6.029078900546541,
+    "sim_MJ": 14.777640491813706,
+    "real_pct_volta_freando": 41.21739130434783,
+    "sim_pct_volta_freando": 13.043478260869565
+  },
+  "Italian": {
+    "real_MJ": 8.929216715573338,
+    "sim_MJ": 11.053950871051573,
+    "real_pct_volta_freando": 10.0,
+    "sim_pct_volta_freando": 8.521739130434783
+  },
+  "Spanish": {
+    "real_MJ": 10.673677068660398,
+    "sim_MJ": 17.47564216012733,
+    "real_pct_volta_freando": 12.687969924812032,
+    "sim_pct_volta_freando": 16.165413533834585
+  },
+  "Monaco": {
+    "real_MJ": 11.054794170323293,
+    "sim_MJ": 12.958974879638792,
+    "real_pct_volta_freando": 23.882896764252695,
+    "sim_pct_volta_freando": 21.263482280431433
+  },
+  "Belgian": {
+    "real_MJ": 7.310436255303747,
+    "sim_MJ": 16.658688796106038,
+    "real_pct_volta_freando": 6.416726748377793,
+    "sim_pct_volta_freando": 11.0310021629416
+  },
+  "Mexico City": {
+    "real_MJ": 11.453253028162372,
+    "sim_MJ": 12.590476671246343,
+    "real_pct_volta_freando": 18.085106382978726,
+    "sim_pct_volta_freando": 15.36643026004728
+  }
+}

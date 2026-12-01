@@ -1,0 +1,68 @@
+{
+  "fonte": [
+    "tracinginsights"
+  ],
+  "corridas": 21,
+  "voltas_limpas": 18512,
+  "ano": 2026,
+  "cv_mae_s": {
+    "média por composto": 0.846,
+    "Ridge (idade²)": 0.678,
+    "Random Forest": 0.709,
+    "XGBoost monotônico": 0.674
+  },
+  "perda_pit_s": 27.1,
+  "estrategia": {
+    "corrida": "2026-Australian Grand Prix",
+    "voltas": 58,
+    "prevista_otima": {
+      "compostos": [
+        "SOFT",
+        "MEDIUM"
+      ],
+      "voltas_de_troca": [
+        29
+      ],
+      "tempo_perdido_total_vs_ritmo_base_s": 79.3
+    },
+    "top3": [
+      {
+        "compostos": [
+          "SOFT",
+          "MEDIUM"
+        ],
+        "trocas": [
+          29
+        ],
+        "delta_s": 0.0
+      },
+      {
+        "compostos": [
+          "MEDIUM",
+          "SOFT"
+        ],
+        "trocas": [
+          29
+        ],
+        "delta_s": 0.0
+      },
+      {
+        "compostos": [
+          "SOFT",
+          "MEDIUM"
+        ],
+        "trocas": [
+          30
+        ],
+        "delta_s": 0.009
+      }
+    ],
+    "usada_pelo_piloto_de_referencia": {
+      "piloto": "ANT",
+      "compostos": [
+        "MEDIUM",
+        "HARD"
+      ]
+    }
+  }
+}

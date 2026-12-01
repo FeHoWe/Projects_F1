@@ -1,0 +1,68 @@
+{
+  "video": {
+    "resolucao": "640x360",
+    "fps": 30,
+    "quadros": 420,
+    "duracao_s": 14.0
+  },
+  "velocidade": {
+    "speed": {
+      "RMSE_ms": 2.65,
+      "MAPE_pct": 4.2,
+      "vies_ms": -1.83
+    },
+    "speed_pitch": {
+      "RMSE_ms": 13.6,
+      "MAPE_pct": 25.6,
+      "vies_ms": -11.35
+    },
+    "speed_naive": {
+      "RMSE_ms": 5.37,
+      "MAPE_pct": 9.2,
+      "vies_ms": -0.55
+    }
+  },
+  "guinada": {
+    "RMSE_rad_s": 0.0005,
+    "pico_verdadeiro": 0.42,
+    "pico_estimado": 0.419
+  },
+  "horizonte_RMSE_px": 0.44,
+  "frenagem": {
+    "pico_decel_verdadeiro_ms2": -19.3,
+    "pico_decel_estimado_ms2": -16.6
+  },
+  "rastreamento": {
+    "pontos_solo_medios": 60.1,
+    "pontos_solo_minimos": 2,
+    "pontos_distantes_medios": 219.4
+  },
+  "limitacoes_MAPE_pct": {
+    "altura_camera_pct": {
+      "-20": 23.0,
+      "-10": 13.4,
+      "0": 4.2,
+      "10": 6.3,
+      "20": 15.4
+    },
+    "focal_pct": {
+      "-10": 13.4,
+      "-5": 8.6,
+      "0": 4.2,
+      "5": 3.3,
+      "10": 6.3
+    },
+    "ruido_sigma": {
+      "0": 4.2,
+      "6": 4.0,
+      "12": 4.8,
+      "24": 7.6
+    },
+    "desfoque_sigma": {
+      "0": 4.2,
+      "1.0": 3.8,
+      "2.0": 3.0,
+      "3.0": 60.3
+    }
+  }
+}

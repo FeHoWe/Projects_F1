@@ -1,0 +1,79 @@
+{
+  "fast": {
+    "ICE (sem ERS)": {
+      "lap_s": 84.966,
+      "gain_s": 0.0,
+      "recuperada_armazenada_MJ": 0.0,
+      "deploy_MJ": 0.0,
+      "soc_swing_MJ": 0.0,
+      "desperdicio_MJ": 4.622,
+      "deploy_nao_atendida_MJ": 0.0
+    },
+    "Uniforme (volta neutra)": {
+      "lap_s": 83.157,
+      "gain_s": 1.809,
+      "recuperada_armazenada_MJ": 4.846,
+      "deploy_MJ": 4.848,
+      "soc_swing_MJ": 1.663,
+      "desperdicio_MJ": 0.0,
+      "deploy_nao_atendida_MJ": 0.0
+    },
+    "Ingênua (tudo no início)": {
+      "lap_s": 83.012,
+      "gain_s": 1.954,
+      "recuperada_armazenada_MJ": 4.768,
+      "deploy_MJ": 4.616,
+      "soc_swing_MJ": 3.124,
+      "desperdicio_MJ": 0.0,
+      "deploy_nao_atendida_MJ": 0.0
+    },
+    "Otimizada (s/MJ)": {
+      "lap_s": 82.807,
+      "gain_s": 2.159,
+      "recuperada_armazenada_MJ": 4.734,
+      "deploy_MJ": 4.27,
+      "soc_swing_MJ": 1.855,
+      "desperdicio_MJ": 0.0,
+      "deploy_nao_atendida_MJ": 0.0
+    }
+  },
+  "sensibilidade": {
+    "cap_mj": {
+      "1": 1.913,
+      "2": 2.159,
+      "4": 2.159,
+      "8": 2.159
+    },
+    "k_kw": {
+      "120": 0.961,
+      "250": 1.729,
+      "350": 2.159,
+      "500": 2.605
+    }
+  },
+  "eficiencia_ida_e_volta": 0.867,
+  "otima": {
+    "recuperacao_armazenada_MJ": 4.73,
+    "implantacao_MJ": 4.27,
+    "limite_recuperacao_ativo": false,
+    "oscilacao_soc_MJ": 1.86
+  },
+  "twisty": {
+    "ICE (sem ERS)": {
+      "lap_s": 52.998,
+      "gain_s": 0.0
+    },
+    "Uniforme (volta neutra)": {
+      "lap_s": 52.685,
+      "gain_s": 0.313
+    },
+    "Ingênua (tudo no início)": {
+      "lap_s": 52.685,
+      "gain_s": 0.313
+    },
+    "Otimizada (s/MJ)": {
+      "lap_s": 52.685,
+      "gain_s": 0.313
+    }
+  }
+}

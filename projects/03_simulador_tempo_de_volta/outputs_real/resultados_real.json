@@ -1,0 +1,214 @@
+{
+  "fonte": "tracinginsights",
+  "ajuste_em": "Australian",
+  "parametros_padrao": {
+    "potência equiv. [kW]": 600.0,
+    "ClA [m²]": 3.0,
+    "CdA [m²]": 1.4
+  },
+  "parametros_calibrados": {
+    "potência equiv. [kW]": 598.534,
+    "ClA [m²]": 5.296,
+    "CdA [m²]": 1.408
+  },
+  "pistas": {
+    "Australian": {
+      "comprimento_m": 5232,
+      "raio_minimo_m": 33,
+      "padrao": {
+        "T_sim": 83.05587615008844,
+        "T_real": 78.518,
+        "erro_tempo_s": 4.537876150088437,
+        "rmse_vel_kmh": 22.533307225043018,
+        "vmax_sim": 314.060761916943,
+        "vmax_real": 327.0
+      },
+      "calibrado_em_Melbourne": {
+        "T_sim": 78.36378904735089,
+        "T_real": 78.518,
+        "erro_tempo_s": -0.1542109526491089,
+        "rmse_vel_kmh": 17.54317132120267,
+        "vmax_sim": 311.9957842829375,
+        "vmax_real": 327.0
+      },
+      "reajustado_na_propria_pista": {
+        "T_sim": 78.36378904735089,
+        "T_real": 78.518,
+        "erro_tempo_s": -0.1542109526491089,
+        "rmse_vel_kmh": 17.54317132120267,
+        "vmax_sim": 311.9957842829375,
+        "vmax_real": 327.0
+      },
+      "parametros_reajustados": [
+        598.53,
+        5.3,
+        1.41
+      ]
+    },
+    "Bahrain": {
+      "comprimento_m": 5476,
+      "raio_minimo_m": 24,
+      "padrao": {
+        "T_sim": 98.17577229024863,
+        "T_real": 95.13,
+        "erro_tempo_s": 3.0457722902486353,
+        "rmse_vel_kmh": 23.328978163069337,
+        "vmax_sim": 309.0587648432996,
+        "vmax_real": 321.0
+      },
+      "calibrado_em_Melbourne": {
+        "T_sim": 91.88410926145085,
+        "T_real": 95.13,
+        "erro_tempo_s": -3.24589073854915,
+        "rmse_vel_kmh": 15.38069117863372,
+        "vmax_sim": 307.31565131454374,
+        "vmax_real": 321.0
+      },
+      "reajustado_na_propria_pista": {
+        "T_sim": 92.72538101640862,
+        "T_real": 95.13,
+        "erro_tempo_s": -2.4046189835913765,
+        "rmse_vel_kmh": 15.086629777295663,
+        "vmax_sim": 318.0833138299802,
+        "vmax_real": 321.0
+      },
+      "parametros_reajustados": [
+        539.79,
+        4.82,
+        1.07
+      ]
+    },
+    "Japanese": {
+      "comprimento_m": 5748,
+      "raio_minimo_m": 23,
+      "padrao": {
+        "T_sim": 93.90455000918398,
+        "T_real": 88.778,
+        "erro_tempo_s": 5.126550009183973,
+        "rmse_vel_kmh": 54.956618703849436,
+        "vmax_sim": 313.8643708929133,
+        "vmax_real": 321.0
+      },
+      "calibrado_em_Melbourne": {
+        "T_sim": 88.16952832125295,
+        "T_real": 88.778,
+        "erro_tempo_s": -0.6084716787470512,
+        "rmse_vel_kmh": 53.54502699518719,
+        "vmax_sim": 311.4927117089014,
+        "vmax_real": 321.0
+      },
+      "reajustado_na_propria_pista": {
+        "T_sim": 92.0223616510584,
+        "T_real": 88.778,
+        "erro_tempo_s": 3.244361651058398,
+        "rmse_vel_kmh": 41.0793956270612,
+        "vmax_sim": 255.77276237689065,
+        "vmax_real": 321.0
+      },
+      "parametros_reajustados": [
+        575.93,
+        7.57,
+        2.5
+      ]
+    },
+    "Italian": {
+      "comprimento_m": 5748,
+      "raio_minimo_m": 38,
+      "padrao": {
+        "T_sim": 82.19888250315881,
+        "T_real": 81.786,
+        "erro_tempo_s": 0.41288250315881214,
+        "rmse_vel_kmh": 26.625598942785967,
+        "vmax_sim": 314.43187647126433,
+        "vmax_real": 341.89180228319555
+      },
+      "calibrado_em_Melbourne": {
+        "T_sim": 78.24856786996949,
+        "T_real": 81.786,
+        "erro_tempo_s": -3.53743213003051,
+        "rmse_vel_kmh": 26.41321045911877,
+        "vmax_sim": 311.9628909646332,
+        "vmax_real": 341.89180228319555
+      },
+      "reajustado_na_propria_pista": {
+        "T_sim": 79.42044659409495,
+        "T_real": 81.786,
+        "erro_tempo_s": -2.3655534059050467,
+        "rmse_vel_kmh": 23.637423745256072,
+        "vmax_sim": 332.58040309835525,
+        "vmax_real": 341.89180228319555
+      },
+      "parametros_reajustados": [
+        512.01,
+        3.9,
+        0.96
+      ]
+    },
+    "Spanish": {
+      "comprimento_m": 5321,
+      "raio_minimo_m": 31,
+      "padrao": {
+        "T_sim": 93.98378344248184,
+        "T_real": 91.824,
+        "erro_tempo_s": 2.1597834424818387,
+        "rmse_vel_kmh": 42.064450839858075,
+        "vmax_sim": 311.1502548790802,
+        "vmax_real": 334.0
+      },
+      "calibrado_em_Melbourne": {
+        "T_sim": 87.25490767908215,
+        "T_real": 91.824,
+        "erro_tempo_s": -4.5690923209178465,
+        "rmse_vel_kmh": 38.955352926764725,
+        "vmax_sim": 311.3907991304026,
+        "vmax_real": 334.0
+      },
+      "reajustado_na_propria_pista": {
+        "T_sim": 88.47698994761362,
+        "T_real": 91.824,
+        "erro_tempo_s": -3.3470100523863806,
+        "rmse_vel_kmh": 34.7241199377006,
+        "vmax_sim": 271.54398898267965,
+        "vmax_real": 334.0
+      },
+      "parametros_reajustados": [
+        684.25,
+        6.26,
+        2.5
+      ]
+    },
+    "Monaco": {
+      "comprimento_m": 3247,
+      "raio_minimo_m": 13,
+      "padrao": {
+        "T_sim": 68.04090522976678,
+        "T_real": 72.051,
+        "erro_tempo_s": -4.0100947702332235,
+        "rmse_vel_kmh": 17.8310193049846,
+        "vmax_sim": 295.78104722017997,
+        "vmax_real": 288.82526015981176
+      },
+      "calibrado_em_Melbourne": {
+        "T_sim": 64.31119322293247,
+        "T_real": 72.051,
+        "erro_tempo_s": -7.739806777067528,
+        "rmse_vel_kmh": 22.308296055120376,
+        "vmax_sim": 296.5098436652455,
+        "vmax_real": 288.82526015981176
+      },
+      "reajustado_na_propria_pista": {
+        "T_sim": 70.06445382767129,
+        "T_real": 72.051,
+        "erro_tempo_s": -1.9865461723287154,
+        "rmse_vel_kmh": 18.395311338652853,
+        "vmax_sim": 288.2212891835429,
+        "vmax_real": 288.82526015981176
+      },
+      "parametros_reajustados": [
+        539.95,
+        2.09,
+        1.29
+      ]
+    }
+  }
+}

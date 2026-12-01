@@ -1,0 +1,125 @@
+{
+  "modelos": {
+    "Média por composto": {
+      "MAE_s": 0.8459,
+      "R2": 0.1065
+    },
+    "Ridge (polinomial)": {
+      "MAE_s": 0.4061,
+      "R2": 0.7583
+    },
+    "Random Forest": {
+      "MAE_s": 0.4511,
+      "R2": 0.7055
+    },
+    "XGBoost (monotônico)": {
+      "MAE_s": 0.4399,
+      "R2": 0.7201
+    }
+  },
+  "idade_maxima_observada": {
+    "S": 26,
+    "M": 38,
+    "H": 49
+  },
+  "estrategia": {
+    "26C": {
+      "top5": [
+        {
+          "estrategia": "M(33) → S(24)",
+          "previsto_s": 5376.67
+        },
+        {
+          "estrategia": "M(34) → S(23)",
+          "previsto_s": 5376.75
+        },
+        {
+          "estrategia": "S(19) → M(17) → S(21)",
+          "previsto_s": 5376.94
+        },
+        {
+          "estrategia": "S(19) → M(18) → S(20)",
+          "previsto_s": 5376.98
+        },
+        {
+          "estrategia": "S(20) → M(17) → S(20)",
+          "previsto_s": 5377.0
+        }
+      ],
+      "otima_verdadeira": "S(24) → M(33)",
+      "tempo_otimo_verdadeiro_s": 5379.47,
+      "regret_xgb_s": 0.0
+    },
+    "35C": {
+      "top5": [
+        {
+          "estrategia": "M(33) → S(24)",
+          "previsto_s": 5360.85
+        },
+        {
+          "estrategia": "M(34) → S(23)",
+          "previsto_s": 5361.11
+        },
+        {
+          "estrategia": "M(32) → S(25)",
+          "previsto_s": 5361.16
+        },
+        {
+          "estrategia": "M(31) → S(26)",
+          "previsto_s": 5361.6
+        },
+        {
+          "estrategia": "M(35) → S(22)",
+          "previsto_s": 5361.74
+        }
+      ],
+      "otima_verdadeira": "S(19) → S(19) → M(19)",
+      "tempo_otimo_verdadeiro_s": 5389.0,
+      "regret_xgb_s": 2.185
+    },
+    "44C": {
+      "top5": [
+        {
+          "estrategia": "S(16) → M(22) → S(19)",
+          "previsto_s": 5391.46
+        },
+        {
+          "estrategia": "S(16) → M(21) → S(20)",
+          "previsto_s": 5391.47
+        },
+        {
+          "estrategia": "S(15) → M(22) → S(20)",
+          "previsto_s": 5391.6
+        },
+        {
+          "estrategia": "S(17) → M(21) → S(19)",
+          "previsto_s": 5391.61
+        },
+        {
+          "estrategia": "S(15) → M(23) → S(19)",
+          "previsto_s": 5391.61
+        }
+      ],
+      "otima_verdadeira": "S(18) → S(18) → M(21)",
+      "tempo_otimo_verdadeiro_s": 5396.97,
+      "regret_xgb_s": 0.56
+    }
+  },
+  "regret_por_modelo": {
+    "Ridge (polinomial)": {
+      "medio_s": 0.298,
+      "maximo_s": 1.512,
+      "erro_previsao_tempo_total_medio_s": 5.82
+    },
+    "Random Forest": {
+      "medio_s": 1.915,
+      "maximo_s": 3.638,
+      "erro_previsao_tempo_total_medio_s": -3.01
+    },
+    "XGBoost (monotônico)": {
+      "medio_s": 0.994,
+      "maximo_s": 2.587,
+      "erro_previsao_tempo_total_medio_s": 3.77
+    }
+  }
+}

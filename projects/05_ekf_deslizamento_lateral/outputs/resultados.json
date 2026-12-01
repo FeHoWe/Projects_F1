@@ -1,0 +1,77 @@
+{
+  "exemplo": {
+    "fus": 0.243,
+    "ekf": 1.591,
+    "kin": 5.304,
+    "open": 1.108
+  },
+  "consistencia": {
+    "frac_erro_dentro_3sigma": 0.985,
+    "NIS_medio": 0.102,
+    "NIS_esperado": 1.0
+  },
+  "biases": {
+    "giro_verdadeiro": -0.0104,
+    "giro_estimado_final": -0.0062,
+    "acel_verdadeiro": -0.134,
+    "acel_estimado_final": -0.008
+  },
+  "monte_carlo_30": {
+    "fus": {
+      "media": 0.23,
+      "desvio": 0.014,
+      "pior": 0.272
+    },
+    "ekf": {
+      "media": 1.572,
+      "desvio": 0.014,
+      "pior": 1.611
+    },
+    "kin": {
+      "media": 4.696,
+      "desvio": 3.417,
+      "pior": 14.214
+    },
+    "open": {
+      "media": 1.111,
+      "desvio": 0.001,
+      "pior": 1.113
+    },
+    "NIS_medio": 0.1
+  },
+  "robustez_rigidez": {
+    "erro_pct": [
+      0,
+      10,
+      20,
+      30,
+      40
+    ],
+    "fusao": [
+      0.092,
+      0.173,
+      0.288,
+      0.446,
+      0.662
+    ],
+    "ekf_dinamico": [
+      0.83,
+      1.293,
+      1.878,
+      2.634,
+      3.644
+    ],
+    "malha_aberta": [
+      0.517,
+      0.892,
+      1.353,
+      1.927,
+      2.663
+    ],
+    "cinematico": 4.696
+  },
+  "manobra": {
+    "ay_max_g": 2.02,
+    "beta_max_graus": 2.94
+  }
+}

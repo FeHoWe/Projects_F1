@@ -1,0 +1,55 @@
+{
+  "config": {
+    "fs_hz": 12000,
+    "snapshot_s": 0.25,
+    "snapshots": 600,
+    "inicio_falha": 400,
+    "janela": 12,
+    "treino_ate": 280,
+    "sementes": 8
+  },
+  "metricas": {
+    "LSTM-AE": {
+      "AUC": 0.918,
+      "precisao": 1.0,
+      "recall": 0.814,
+      "F1": 0.897,
+      "atraso_medio_snapshots": 34.4,
+      "detectou_em": "8/8",
+      "alarmes_falsos_pct": 0.0
+    },
+    "IsolationForest": {
+      "AUC": 0.894,
+      "precisao": 1.0,
+      "recall": 0.667,
+      "F1": 0.798,
+      "atraso_medio_snapshots": 55.9,
+      "detectou_em": "8/8",
+      "alarmes_falsos_pct": 0.0
+    },
+    "z-score (8 feat.)": {
+      "AUC": 0.903,
+      "precisao": 1.0,
+      "recall": 0.731,
+      "F1": 0.845,
+      "atraso_medio_snapshots": 50.5,
+      "detectou_em": "8/8",
+      "alarmes_falsos_pct": 0.0
+    },
+    "z-score (só RMS)": {
+      "AUC": 0.747,
+      "precisao": 1.0,
+      "recall": 0.501,
+      "F1": 0.662,
+      "atraso_medio_snapshots": 94.9,
+      "detectou_em": "8/8",
+      "alarmes_falsos_pct": 0.0
+    }
+  },
+  "severidade_media_no_alarme": {
+    "LSTM-AE": 0.412,
+    "IsolationForest": 0.67,
+    "z-score (8 feat.)": 0.606,
+    "z-score (só RMS)": 1.139
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "validacao": {
+    "vcurva_erro_rel_max": 1.9604319672406487e-12,
+    "circulo_erro_tempo_rel": 0.00038348051097347285,
+    "circulo_v_kmh": 177.96437174874373,
+    "balanco_energia_erro_rel": 1.6027964791463622e-16,
+    "uso_max_da_elipse_de_atrito": 1.054756421174128,
+    "convergencia_ds": {
+      "20": {
+        "lap_s": 83.6685,
+        "uso_elipse_max": 1.1291
+      },
+      "10": {
+        "lap_s": 84.6371,
+        "uso_elipse_max": 1.1108
+      },
+      "5": {
+        "lap_s": 84.9658,
+        "uso_elipse_max": 1.0548
+      },
+      "2": {
+        "lap_s": 85.1317,
+        "uso_elipse_max": 1.0208
+      },
+      "1": {
+        "lap_s": 85.1816,
+        "uso_elipse_max": 1.0103
+      }
+    }
+  },
+  "sensibilidade": {
+    "fast": {
+      "massa": {
+        "menos5": -0.631,
+        "mais5": 0.598
+      },
+      "potência": {
+        "menos5": 0.576,
+        "mais5": -0.526
+      },
+      "aderência (μ)": {
+        "menos5": 1.833,
+        "mais5": -1.651
+      },
+      "downforce (ClA)": {
+        "menos5": 0.002,
+        "mais5": 0.036
+      },
+      "arrasto (CdA)": {
+        "menos5": -0.355,
+        "mais5": 0.357
+      },
+      "sens. à carga": {
+        "menos5": -0.178,
+        "mais5": 0.177
+      },
+      "resist. rolamento": {
+        "menos5": -0.018,
+        "mais5": 0.018
+      }
+    },
+    "twisty": {
+      "massa": {
+        "menos5": -0.366,
+        "mais5": 0.339
+      },
+      "potência": {
+        "menos5": 0.124,
+        "mais5": -0.108
+      },
+      "aderência (μ)": {
+        "menos5": 1.548,
+        "mais5": -1.397
+      },
+      "downforce (ClA)": {
+        "menos5": 0.202,
+        "mais5": -0.185
+      },
+      "arrasto (CdA)": {
+        "menos5": -0.098,
+        "mais5": 0.099
+      },
+      "sens. à carga": {
+        "menos5": -0.14,
+        "mais5": 0.139
+      },
+      "resist. rolamento": {
+        "menos5": -0.006,
+        "mais5": 0.006
+      }
+    }
+  },
+  "otimizacao": {
+    "fast": {
+      "theta_front": 4.517,
+      "theta_rear": 13.494,
+      "lap_s": 84.943,
+      "cla": 2.883,
+      "cda": 1.381,
+      "L_D": 2.087
+    },
+    "twisty": {
+      "theta_front": 14.239,
+      "theta_rear": 27.996,
+      "lap_s": 52.067,
+      "cla": 3.805,
+      "cda": 1.998,
+      "L_D": 1.905
+    },
+    "cruzado": {
+      "setup_fast_na_pista_fast": 84.943,
+      "setup_fast_na_pista_twisty": 53.247,
+      "setup_twisty_na_pista_fast": 85.7,
+      "setup_twisty_na_pista_twisty": 52.067
+    }
+  },
+  "gg": {
+    "max_lat_g": 4.014809005339865,
+    "max_brake_g": 4.7211513627936155,
+    "max_accel_g": 1.2482600475156105,
+    "vmax_kmh": 310.05308428663517,
+    "vmin_kmh": 122.55479177316408,
+    "lap_s": 84.9465223357419
+  }
+}

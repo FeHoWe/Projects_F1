@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+pandas
+scikit-learn
+xgboost
+opencv-python
+torch
+requests
+# opcional (fontes de dados reais não testadas): fastf1
